@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import JsonFormatter from './features/json-formatter/JsonFormatter'
+import MarkdownViewer from './features/markdown-viewer/MarkdownViewer'
 import SingleLineFormatter from './features/single-line/SingleLineFormatter'
 import TextCompareTool from './features/text-compare/TextCompareTool'
 import ToolTabs, { type ToolId } from './components/ToolTabs'
@@ -20,6 +21,11 @@ const pageCopy: Record<ToolId, { eyebrow: string; title: ReactNode; description:
     eyebrow: 'TEK SATIR DÖNÜŞTÜRÜCÜ',
     title: <>Metni <span>tek satıra</span> indirin.</>,
     description: 'Satır sonlarını ve fazla boşlukları tek boşluğa dönüştürün.',
+  },
+  markdown: {
+    eyebrow: 'MARKDOWN VIEWER',
+    title: <>Markdown’ı <span>önizleyin.</span></>,
+    description: 'Markdown yazın, biçimlendirilmiş halini anında görün.',
   },
 }
 
@@ -55,10 +61,11 @@ function App() {
         {activeTool === 'compare' && <TextCompareTool />}
         {activeTool === 'json' && <JsonFormatter />}
         {activeTool === 'single-line' && <SingleLineFormatter />}
+        {activeTool === 'markdown' && <MarkdownViewer />}
       </div>
 
       <footer className="footer">
-        <span>Metin ve JSON verileriniz yalnızca tarayıcınızda işlenir.</span>
+        <span>İçerikleriniz yalnızca tarayıcınızda işlenir.</span>
         <span>Basitçe, satır satır.</span>
       </footer>
     </main>

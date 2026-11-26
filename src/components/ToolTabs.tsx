@@ -1,4 +1,4 @@
-export type ToolId = 'compare' | 'json' | 'single-line'
+export type ToolId = 'compare' | 'json' | 'single-line' | 'markdown'
 
 const tools: Array<{ id: ToolId; label: string; path: string }> = [
   {
@@ -15,6 +15,11 @@ const tools: Array<{ id: ToolId; label: string; path: string }> = [
     id: 'single-line',
     label: 'Tek satıra indir',
     path: 'M3 6h14M3 10h14M3 14h14M6 4l-3 2 3 2m8 0 3 2-3 2',
+  },
+  {
+    id: 'markdown',
+    label: 'Markdown viewer',
+    path: 'M3 5.5A1.5 1.5 0 0 1 4.5 4h11A1.5 1.5 0 0 1 17 5.5v9a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 14.5zM6 12V8l2 2 2-2v4m3-2h3m0 0-1.5-1.5M16 10l-1.5 1.5',
   },
 ]
 
