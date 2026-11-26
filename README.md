@@ -1,23 +1,23 @@
 # Tools
 
-Tarayıcıda çalışan küçük metin araçları:
+Small browser-based text tools:
 
-- **Metin karşılaştırma:** İki metindeki satır ve karakter farklarını gösterir; değişiklikler arasında gezinmeyi destekler.
-- **JSON beautify:** JSON verisini doğrular ve seçilen girintiyle biçimlendirir.
-- **Tek satıra indir:** Satır sonlarını ve ardışık boşlukları tek boşluğa dönüştürür.
+- **Text comparison:** Displays line and character differences between two texts and supports navigation between changes.
+- **JSON beautifier:** Validates JSON data and formats it using the selected indentation.
+- **Convert to one line:** Replaces line breaks and consecutive whitespace with a single space.
 
-Metinler sunucuya gönderilmez; araçlar işlemleri tarayıcıda yapar.
+Text is never sent to a server; all tools process it locally in the browser.
 
-## Geliştirme
+## Development
 
-Node.js ve npm kurulu olmalıdır.
+Node.js and npm must be installed.
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Kontroller
+## Checks
 
 ```bash
 npm run lint
@@ -25,14 +25,14 @@ npm run build
 npm run preview
 ```
 
-## Proje yapısı
+## Project structure
 
 ```text
 src/
-  components/              # Araç seçimi ve paylaşılan arayüz bileşenleri
+  components/              # Tool selection and shared interface components
   features/
-    json-formatter/        # JSON biçimlendirici
-    single-line/           # Çok satırdan tek satıra dönüştürücü
-    text-compare/          # Metin karşılaştırma arayüzü ve diff algoritması
-  styles/                  # Araçlar arasında paylaşılan stiller
+    json-formatter/        # JSON formatter
+    single-line/           # Multi-line to single-line converter
+    text-compare/          # Text comparison interface and diff algorithm
+  styles/                  # Shared styles across tools
 ```
